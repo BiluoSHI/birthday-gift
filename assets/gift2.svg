@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="好运加成券">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#fff8ed"/><rect x="2" y="2" width="3" height="3" fill="#fae5f0"/></pattern></defs>
+<path d="M44 44H1156V756H44Z" fill="#cba9ed" stroke="#8d4eb5" stroke-width="8"/>
+<path d="M60 60H1140V740H60Z" fill="url(#dots)" stroke="#fff7fe" stroke-width="10"/>
+<path d="M72 72H1128V224H72Z" fill="#fac5e7"/>
+<path d="M80 234H1120" stroke="#d49adc" stroke-width="8" stroke-dasharray="16 12"/>
+<g fill="#833bb1" font-family="monospace" text-anchor="middle"><text x="600" y="166" font-size="54" font-weight="bold">YOU GOT A GIFT!</text><text x="600" y="396" font-size="120" fill="#dd8ac0">★</text><text x="600" y="510" font-size="74" font-weight="bold">好运加成券</text><text x="600" y="646" font-size="36">愿每一次尝试都有惊喜</text></g>
+<path d="M144 565H1056" stroke="#bb87d4" stroke-width="5" stroke-dasharray="14 12"/>
+</svg>
